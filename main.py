@@ -1,9 +1,8 @@
 from pathlib import Path
 
 EXCUSE = (
-    "I saw you waving, but I skipped your stop because a toddler in light-up shoes "
-    "yanked my yellow stop cord eleven times in two blocks and I couldn’t let "
-    "him think he was driving."
+    "I saw you waving at Tesco at 8:12, but yesterday you called the new tram "
+    "'the love of my life,' so I drove past; I don't do rail replacement."
 )
 
 
